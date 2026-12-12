@@ -1,5 +1,9 @@
 # Classroom Face Attendance (30-40s Target)
 
+## Problem and engineering approach
+
+Manual classroom attendance consumes teaching time and makes reporting cumbersome. This prototype combines a camera ingestion pipeline, face embeddings, session-level deduplication, a persistent roster and CSV reporting. It demonstrates the trade-off between inference latency and recognition quality. The stated timing and accuracy figures are targets or indicative estimates, not independently validated benchmarks. Use only with informed consent, minimize biometric retention, and provide a manual attendance alternative.
+
 High-throughput classroom attendance system for a standard laptop/PC webcam.
 
 This project uses:
