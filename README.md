@@ -1,4 +1,6 @@
-# Classroom Face Attendance (30-40s Target)
+# SmartAttendance — Computer Vision Attendance System
+
+Portfolio project · Maintained by [Deepanshu](https://github.com/deepanshu4764)
 
 ## Problem and engineering approach
 
